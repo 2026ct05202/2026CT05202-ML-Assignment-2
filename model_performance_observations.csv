@@ -1,0 +1,7 @@
+ML Model Name,Observation about model performance
+Logistic Regression,"Strong linear baseline with Accuracy=0.8539, AUC=0.9075, F1=0.7835, and MCC=0.5746. Standardization supported stable optimization, although nonlinear class boundaries limited performance relative to kNN."
+Decision Tree,"Achieved Accuracy=0.8169, AUC=0.7475, F1=0.7480, and MCC=0.4960. The single tree captured nonlinear patterns but generalized less effectively than the Random Forest because of higher variance."
+kNN,"Achieved Accuracy=0.8320, AUC=0.8562, Precision=0.7718, Recall=0.7517, F1=0.7607, and MCC=0.5232. It produced the strongest overall classification performance, showing that same-digit samples form effective local neighborhoods after standardization."
+Naive Bayes,"Achieved Accuracy=0.7937, AUC=0.8292, F1=0.6449, and MCC=0.3406. Performance was constrained by the Gaussian and conditional-independence assumptions, which are restrictive for correlated image pixels."
+Random Forest (Ensemble),"Achieved Accuracy=0.8541, the highest AUC of 0.9027, F1=0.7876, and MCC=0.5797. It substantially outperformed the single Decision Tree, demonstrating the variance-reduction benefit of ensemble learning."
+Overall Winner for your dataset?,"Random Forest (Ensemble) is the overall winner. It achieved Accuracy=0.8541, Precision=0.8085, Recall=0.7724, F1=0.7876, and MCC=0.5797. The decision uses the combined evidence from all six required metrics rather than Accuracy alone."
